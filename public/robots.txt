@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://voonnagowriganesh.vercel.app/sitemap.xml
